@@ -1,0 +1,179 @@
+:root {
+  --bg: #928484;
+  --card: #000000;
+  --primary: #7d36df;
+  --text: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(310deg, #1a0b37, #000000);
+  color: var(--text);
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+  flex: 1;
+  justify-content: right;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.primary {
+  background: var(--primary);
+  color: white;
+}
+
+.primary:hover {
+  transform: scale(1.05);
+}
+
+.ghost {
+  border: 1px solid #545a63;
+  color: white;
+}
+
+.ghost:hover {
+  background: #231f1f;
+}
+
+.hero {
+  padding: 80px 0;
+}
+
+.hero-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+}
+
+.hero-text span {
+  color: var(--primary);
+}
+
+.hero-text p {
+  margin: 20px 0;
+  color: #9ca3af;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.proof {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #6b7280;
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 10px;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+}
+.features {
+  padding: 60px 0;
+  background-color: transparent;
+  color: #6b7280;
+}
+
+.grid {
+  display: grid;
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+  line-height: 1.5;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background-color: #09090a;
+}
+
+.cta {
+  padding: 80px 20px;
+  text-align: center;
+  color: rgb(255, 255, 255);
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+}
+
+@media (min-width: 768px) {
+  .menu {
+    display: flex;
+  }
+
+  .hero-grid {
+    flex-direction: row;
+    text-align: left;
+    align-items: center;
+  }
+
+  .hero-text h1 {
+    font-size: 3rem;
+  }
+
+  .hero-buttons {
+    justify-content: flex-start;
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
